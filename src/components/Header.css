@@ -1,0 +1,21 @@
+.header{
+    display: flex;
+    justify-content: space-between;
+}
+
+.left-side {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+    .icon{
+    color: rgb(0, 119, 255);
+    font-size: 40px;
+    font-weight: bold;
+    }
+
+
+
+.right-side{
+
+}
