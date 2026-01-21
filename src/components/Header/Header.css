@@ -1,0 +1,56 @@
+.header{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    background-color: #FFF;
+    -webkit-box-shadow: 1px 10px 8px 0px rgba(34, 60, 80, 0.2);
+    -moz-box-shadow: 1px 10px 8px 0px rgba(34, 60, 80, 0.2);
+    box-shadow: 1px 10px 8px 0px rgba(34, 60, 80, 0.2);
+}
+    .main-head{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+        .left-side {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        }
+            .icon{
+            color: rgb(0, 119, 255);
+            font-size: 40px;
+            font-weight: bold;
+            }
+        .right-side {
+            display: flex;
+            align-items: center;
+        }
+            .admin-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+
+            padding: 8px 14px;
+            border: 1px solid rgb(0, 119, 255);
+            border-radius: 999px;
+
+            text-decoration: none;
+            color: rgb(0, 119, 255);
+            font-weight: 600;
+            line-height: 1;
+
+            background: transparent;
+            cursor: pointer;
+            }
+                .admin-icon {
+                width: 18px;
+                height: 18px;
+                display: block;
+                }
+                .admin-btn:hover {
+                background: rgba(46, 154, 255, 0.08);
+                }
+                .admin-btn:focus-visible {
+                outline: 3px solid rgba(46, 154, 255, 0.35);
+                outline-offset: 2px;
+                }
