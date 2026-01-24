@@ -1,0 +1,27 @@
+[
+  {
+    "id": "first",
+    "title": "Колесо фортуны",
+    "imageKey": "first"
+  },
+  {
+    "id": "second",
+    "title": "Умный горшок",
+    "imageKey": "second"
+  },
+  {
+    "id": "third",
+    "title": "Алгоритмическое колесо",
+    "imageKey": "third"
+  },
+  {
+    "id": "four",
+    "title": "Котик",
+    "imageKey": "four"
+  },
+  {
+    "id": "five",
+    "title": "orange cat",
+    "imageKey": "five"
+  }
+]
