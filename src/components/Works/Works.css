@@ -1,0 +1,12 @@
+.works h2 {
+    text-align: center;
+}
+    .works-grid{
+        display: flex;
+        flex-wrap: wrap;
+    }
+        .work-card{
+            background-color: rgb(255, 255, 255);
+            display: flex;
+            gap: 20px;
+        }

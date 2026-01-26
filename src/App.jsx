@@ -7,8 +7,8 @@ function App() {
   return (
     <>
       <Header />
-      <About/>
-      <WorksPage/>
+      <About />
+      <WorksPage />
     </>
   )
 }
