@@ -2,14 +2,14 @@ import './Works.css'
 import works from '../../assets/data/works.json'
 import WorksCard from './WorksCard'
 
-import firstImg from '../../assets/img/first.png'
+import ardImg from '../../assets/img/ard.png'
 import secondImg from '../../assets/img/second.jpg'
 import threeImg from '../../assets/img/three.jpg'
 import fourImg from '../../assets/img/four.jpg'
 import fiveImg from '../../assets/img/five.jpg'
 
 const images = {
-  first: firstImg,
+  ard: ardImg,
   second: secondImg,
   third: threeImg,
   four: fourImg,
