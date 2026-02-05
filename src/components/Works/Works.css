@@ -10,7 +10,9 @@
             justify-content: space-evenly;
         }
             .work-card{
-                background-color: #E1EDE6;
+                background-color: var(--bg-card);
+                color: var(--accent);
+
                 width: 30%;
                 /* padding: 20px; */
                 display: flex;

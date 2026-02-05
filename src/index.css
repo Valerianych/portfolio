@@ -11,6 +11,16 @@
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  --bg-main: #F6F5F3;
+  --bg-section: #FFFFFF;
+  --bg-card: #FAF7F6;
+
+  --text-main: #1E1E1E;
+  --text-muted: #6F6F6F;
+
+  --accent: #8B2E2E;
+  --accent-soft: #B84A4A;
+  --accent-light: #F2DCDC;
 }
 
 body {
